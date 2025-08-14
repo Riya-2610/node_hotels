@@ -4,7 +4,7 @@ import { db } from "./db.js";
 import personRouter from "./routes/personRouter.js";
 import menuRouter from "./routes/menuRouter.js";
 const app = express();
-const port = 5000;
+const port = process.env.PORT|| 5000;
 
 app.use(bodyParser.json());
 
